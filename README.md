@@ -14,6 +14,6 @@ I built a Python trading system with MetaTrader 5 integration and repeatable bac
 
 I built a Next.js hackathon project that traces cloud outage credits to customer invoices. It flags outstanding amounts and checks imported ledger records to verify that corrections were applied.
 
-[Public interactive demo](https://credit-docket-demo.kindoatcake.chatgpt.site/) · [Source code and walkthrough](https://github.com/Terrxnce/credit-docket)
+[Public interactive demo](https://credit-docket-demo.vercel.app/) · [Source code and walkthrough](https://github.com/Terrxnce/credit-docket)
 
 [LinkedIn](https://www.linkedin.com/in/terryndifor)
